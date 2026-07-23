@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 28-jun-2026
+  Major Features:
+    - Initial Release
+    - Settings to reduce the severity of downgrading from default 100% down to 0%

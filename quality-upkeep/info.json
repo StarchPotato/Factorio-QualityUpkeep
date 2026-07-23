@@ -1,0 +1,12 @@
+{
+  "name": "quality-upkeep",
+  "version": "0.1.0",
+  "factorio_version": "2.1",
+  "title": "Quality Upkeep",
+  "author": "Starchie",
+  "description": "Negative quality rates are no longer ignored.  Recipes have a chance of downgrading if affected by negative quality",
+  "dependencies":
+	[
+	"quality"
+	]
+}
